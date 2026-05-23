@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-label="Residential solar rooftop illustration">
+  <defs>
+    <linearGradient id="roof" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#8A7650"/>
+      <stop offset="100%" stop-color="#5A4A34"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#ECE7D1"/>
+      <stop offset="100%" stop-color="#8E977D"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" rx="40" fill="#1d1911" />
+  <path d="M110 340 L400 180 L690 340 L690 460 L110 460 Z" fill="url(#roof)" />
+  <g fill="none" stroke="#DBCEA5" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M160 360 L160 440" />
+    <path d="M220 340 L220 460" />
+    <path d="M280 340 L280 460" />
+    <path d="M340 340 L340 460" />
+    <path d="M400 340 L400 460" />
+    <path d="M460 360 L460 440" />
+    <path d="M520 360 L520 440" />
+    <path d="M580 360 L580 440" />
+  </g>
+  <rect x="140" y="360" width="110" height="70" rx="12" fill="url(#panel)" />
+  <rect x="260" y="360" width="110" height="70" rx="12" fill="url(#panel)" />
+  <rect x="380" y="360" width="110" height="70" rx="12" fill="url(#panel)" />
+  <rect x="500" y="360" width="110" height="70" rx="12" fill="url(#panel)" />
+  <rect x="180" y="340" width="80" height="20" fill="#DBCEA5" opacity="0.6" />
+  <rect x="300" y="340" width="80" height="20" fill="#DBCEA5" opacity="0.6" />
+  <ellipse cx="620" cy="160" rx="90" ry="70" fill="#DBCEA5" opacity="0.25" />
+  <circle cx="620" cy="150" r="40" fill="#ECE7D1" />
+  <circle cx="624" cy="148" r="16" fill="#8A7650" />
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-label="Solar farm illustration">
+  <defs>
+    <linearGradient id="panel" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#ECE7D1"/>
+      <stop offset="100%" stop-color="#8E977D"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" rx="40" fill="#19140f" />
+  <path d="M80 380 h640 v100 h-640 z" fill="#2f2921" />
+  <g fill="url(#panel)" stroke="#DBCEA5" stroke-width="6">
+    <rect x="120" y="280" width="120" height="80" rx="12" />
+    <rect x="300" y="260" width="120" height="80" rx="12" />
+    <rect x="480" y="300" width="120" height="80" rx="12" />
+    <rect x="620" y="280" width="120" height="80" rx="12" />
+  </g>
+  <path d="M180 360 l0 -48" stroke="#DBCEA5" stroke-width="10" />
+  <path d="M360 340 l0 -40" stroke="#DBCEA5" stroke-width="10" />
+  <path d="M540 360 l0 -48" stroke="#DBCEA5" stroke-width="10" />
+  <path d="M680 350 l0 -40" stroke="#DBCEA5" stroke-width="10" />
+  <circle cx="660" cy="120" r="58" fill="#DBCEA5" opacity="0.9" />
+  <path d="M620 120 h80" stroke="#8A7650" stroke-width="10" />
+  <path d="M660 80 v80" stroke="#8A7650" stroke-width="10" />
+</svg>
